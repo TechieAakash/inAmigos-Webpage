@@ -1,0 +1,13 @@
+{
+  "name": "inamigos-webpage",
+  "version": "1.0.0",
+  "description": "InAmigos Foundation static webpage ready for deployment.",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "keywords": ["static", "webpage", "inAmigos", "foundation"],
+  "author": "InAmigos Foundation",
+  "license": "MIT"
+}
